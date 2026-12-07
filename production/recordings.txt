@@ -1,0 +1,10 @@
+Original recording inputs for mix.py. Download each file under the local name in the middle column. SHA-256 is computed on the downloaded bytes. Artist and license details are in ../credits.txt.
+
+b62c7184cf3241862698a596c0c824cfd0717a6cec0089436d46270fe94cb00a  0_0.wav   https://opengameart.org/sites/default/files/Thunder%2C%20Very%20Close%2C%20Rain%2C%2001.wav
+996d34046faa8e3e886f49eda1450c9a501bdec0e02f35804a2f1d0507d1bf78  1_0.mp3   https://opengameart.org/sites/default/files/gregor_quendel_-_free_thunder_ambience_-_mp3_0.mp3
+d91a1effc2964673033fa9f8d22093029fa0b500aea0bafb86724738c0e89fe3  2_0.ogg   https://opengameart.org/sites/default/files/cannon_miss_0.ogg
+465356e0e32e71a5c29fda529a0ac23af7791c62e3bd862e8cb2961eb104e1b1  4_0.ogg   https://opengameart.org/sites/default/files/tree_creak_0.ogg
+fcfca178eca2eac536e8c2a4ed5cf8096e44c921acd587047b3d9f1d7845435c  5_0.flac  https://opengameart.org/sites/default/files/wave_01_cc0-18363__jasinski__alkaibeach.flac
+53b5c28c0edc36f049e77e65f2cf8a86135103328c44c1507c416e6469d18096  5_1.flac  https://opengameart.org/sites/default/files/wave_02_cc0-18363__jasinski__alkaibeach.flac
+fc795f95f352b354867d69a587daecb8815334e28e3b56a7798c5f3005349054  5_2.flac  https://opengameart.org/sites/default/files/wave_03_cc0-18363__jasinski__alkaibeach.flac
+3c490e736365fdd617ce8405470d8878fc6146d9a8dba448d622addb01cfff3b  5_3.flac  https://opengameart.org/sites/default/files/wave_04_cc0-18363__jasinski__alkaibeach.flac

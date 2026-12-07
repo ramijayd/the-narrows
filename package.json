@@ -1,0 +1,14 @@
+{
+  "name": "the-narrows",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "verify": "node verification/verify.cjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.180.0"
+  }
+}

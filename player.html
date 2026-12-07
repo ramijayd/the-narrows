@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Narrows</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#050709;color:#fffaf1;font-family:system-ui,sans-serif}
+body{display:grid;place-items:center}
+main{position:relative;width:min(100vw,237.037vh);width:min(100vw,237.037dvh);aspect-ratio:64 / 27;background:#0b1519;isolation:isolate}
+canvas{width:100%;height:100%;display:block;cursor:pointer}
+footer{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:clamp(14px,2.1vw,38px);padding:4% 3% 2.1%;background:linear-gradient(transparent,#03080aa8 62%,#03080ad1);transition:opacity .25s;pointer-events:none}
+footer button{pointer-events:auto}
+.running footer{opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.running canvas{cursor:none}
+h1{margin:0;font:400 clamp(19px,2.5vw,42px) Georgia,serif;letter-spacing:.07em}
+small{opacity:.8;font-size:clamp(12px,.87vw,16px);letter-spacing:.05em}
+button{color:inherit;font:inherit;cursor:pointer;border:0;background:none}
+#watch{margin-left:auto;background:#f3ede0;color:#17202a;padding:.83em 1.42em;border-radius:3em;font-size:clamp(13px,.96vw,17px);font-weight:600;display:flex;align-items:center;gap:.78em;transition:background .2s}
+#watch:hover{background:white}
+button:disabled{opacity:.7;cursor:default}
+button:focus-visible{outline:2px solid #ffd382;outline-offset:4px}
+#about,#screen{padding:.4em 0}
+button svg{display:block}
+dialog{max-width:min(92vw,620px);max-height:78vh;color:#dce6ed;background:#0c171c;border:1px solid #35505c;border-radius:10px;line-height:1.56;padding:24px 32px}
+dialog::backdrop{background:#0009}
+summary{cursor:pointer}
+pre{font:14px/1.65 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+dialog button{float:right;color:#ffe2ac}
+a{color:#b6e4ff}
+#failed{position:absolute;inset:19% 10% auto;text-align:center}
+@media(max-width:850px){footer{gap:12px}h1{letter-spacing:0}small{font-size:9px}}
+@media(max-width:580px){small{position:absolute;top:100%;left:3%;padding-top:6px;font-size:11px}#watch{padding:.58em .9em;font-size:12px}#watch svg{width:8px}h1{font-size:15px}footer{gap:9px}#about svg,#screen svg{width:16px}}
+</style>
+<main id="stage">
+<canvas aria-label="The Narrows, an animated storm on a lake" id="canvas"></canvas>
+<p hidden id="failed">This scene needs WebGL 2 and hardware acceleration. You can also watch The Narrows as an MP4.</p>
+<footer id="panel">
+<h1>The Narrows</h1><small>27 seconds &nbsp;·&nbsp; Lightning flashes</small>
+<button id="watch" disabled><svg width="11" height="13" viewBox="0 0 11 13" fill="currentColor" aria-hidden="true"><path d="M0 0L11 6.5 0 13Z"/></svg><span id="label">Preparing scene</span></button>
+<button id="screen" aria-label="Fullscreen" title="Fullscreen (F)"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9V4H9M15 4H21V9M21 15V20H15M9 20H3V15"/></svg></button>
+<button id="about" aria-label="Credits and shortcuts" title="Credits and shortcuts"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9.1"/><path d="M12 11V17M12 7V9"/></svg></button>
+</footer></main>
+<dialog id="info">
+<button onclick="this.closest('dialog').close()">Close</button><b>Viewing the film</b>
+<p>Click the picture or press Space to pause and resume. F toggles fullscreen. M toggles sound. R restarts the film.</p>
+<pre>__CREDITS__</pre>
+<details><summary>Sky panorama prompt</summary><pre>__PROMPT__</pre></details>
+<details><summary>Three.js license</summary><pre>__LICENSE__</pre></details>
+</dialog>
+<script>const imageURLs=__IMAGES__, soundURL=__SOUND__;</script>
+<script>__SCRIPT__</script></html>

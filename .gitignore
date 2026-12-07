@@ -1,0 +1,9 @@
+node_modules/
+The Narrows.html
+__pycache__/
+*.pyc
+production/*.wav
+production/*.flac
+production/*.ogg
+production/*.mp3
+production/*.png
